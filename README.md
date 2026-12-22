@@ -39,7 +39,9 @@ integration, not a headless VPN service.
 | Fastest | Connect to the best available server |
 | `t` | Toggle |
 | `/` | Search |
-| `j` / `k` | Move |
+| `Enter` in search | Choose the first match, or keep editing if there are no matches |
+| `Down` in search | Move to the first match, or to Fastest if there are no matches |
+| `j` / `k` | Move outside the search field |
 | `b` | Back to countries |
 | `r` | Refresh |
 | `omarchy-shell rafi.protonvpn toggleVpn` | Same toggle from a keybind |

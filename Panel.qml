@@ -417,12 +417,14 @@ Panel {
               root.listIndex = 0
             }
             onAccepted: {
+              if (root.listModel.length === 0) return
+              root.setListCursor(0)
               root.searchFocused = false
               keyCatcher.forceActiveFocus()
               root.activateCursor()
             }
             Keys.onPressed: function(event) {
-              if (event.key === Qt.Key_Down || event.text === "j") {
+              if (event.key === Qt.Key_Down) {
                 root.cursorActive = true
                 root.focusSection = root.listModel.length > 0 ? "list" : "fastest"
                 root.listIndex = 0
